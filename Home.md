@@ -12,3 +12,6 @@ Welcome to the walz.alexanderboenninger wiki!
 * Zeit & Geld
 * Ziele 
 * Arbeitsplan
+
+### Infos
+Arbeitsstunden pro Woche: 30 Stdunden (gemäss Anmeldeformular für quellensteuerpflichtige Arbeitnehmende)
