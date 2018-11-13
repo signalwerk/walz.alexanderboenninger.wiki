@@ -6,12 +6,13 @@ Welcome to the walz.alexanderboenninger wiki!
 * SourceTree
 * node (yarn & npm)
 * Editor
+* Dropbox oder Google-Drive
  
 ### ToDo
 * Mögliche Arbeiten
 * Zeit & Geld
 * Ziele 
-* Arbeitsplan
+* Arbeitsplan & Blog
 
 ### Infos
 Arbeitsstunden pro Woche: 30 Stdunden (gemäss Anmeldeformular für quellensteuerpflichtige Arbeitnehmende)
