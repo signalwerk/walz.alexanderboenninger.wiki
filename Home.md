@@ -13,6 +13,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Zeit & Geld
 * Ziele 
 * Arbeitsplan & Blog
+* Formulare von Quellensteuer/Anmeldung übergeben
 
 ### Infos
 Arbeitsstunden pro Woche: 30 Stdunden (gemäss Anmeldeformular für quellensteuerpflichtige Arbeitnehmende)
