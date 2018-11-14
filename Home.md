@@ -12,6 +12,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Mögliche Arbeiten
 * Zeit & Geld
 * Ziele 
+* Google Map
 * Arbeitsplan & Blog
 * Formulare von Quellensteuer/Anmeldung übergeben
 
