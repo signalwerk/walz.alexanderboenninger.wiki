@@ -9,6 +9,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Dropbox oder Google-Drive
  
 ### ToDo
+* Instax
 * Mögliche Arbeiten
 * Zeit & Geld
 * Ziele 
