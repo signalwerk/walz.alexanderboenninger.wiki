@@ -2,6 +2,7 @@ Welcome to the walz.alexanderboenninger wiki!
 
 ## Samstag
 * Fahrrad 
+* W-Lan
 * Geld
 * Arbeitsplatz
   * Schlüssel
