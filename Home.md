@@ -1,5 +1,12 @@
 Welcome to the walz.alexanderboenninger wiki!
 
+## Samstag
+* Fahrrad 
+* Geld
+* Arbeitsplatz
+  * Schlüssel
+  * Ansprechpartner
+
 
 ## 1. Arbeitstag 
 ### Installation
