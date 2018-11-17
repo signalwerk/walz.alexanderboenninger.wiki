@@ -5,7 +5,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Geld
 * Arbeitsplatz
   * Schlüssel
-  * Ansprechpartner
+  * [Ansprechpartner](https://github.com/signalwerk/B585)
 * Arbeiten
 
 ## 1. Arbeitstag 
@@ -16,7 +16,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Dropbox oder Google-Drive
  
 ### ToDo
-* [B585](https://github.com/signalwerk/B585)
+
 * Instax
 * Mögliche Arbeiten
 * Zeit & Geld
