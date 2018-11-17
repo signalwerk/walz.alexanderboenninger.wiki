@@ -11,6 +11,8 @@ Welcome to the walz.alexanderboenninger wiki!
   * [Ansprechpartner – Annegreth & Beat](https://github.com/signalwerk/B585/blob/master/people/seating.md)
 * Arbeiten
 * [Atelier](https://signalwerk.github.io/B585.website/)
+* 23.11.2018 – vormittag Vortrag
+* 26.11.2018 – Werkstatt besuch
 
 ## 1. Arbeitstag 
 ### Installation
@@ -30,4 +32,4 @@ Welcome to the walz.alexanderboenninger wiki!
 * Formulare von Quellensteuer/Anmeldung übergeben
 
 ### Infos
-Arbeitsstunden pro Woche: 30 Stdunden (gemäss Anmeldeformular für quellensteuerpflichtige Arbeitnehmende)
+Arbeitsstunden pro Woche: 30 Stdunden (gemäss Anmeldeformular für quellensteuerpflichtige Arbeitnehmende)
