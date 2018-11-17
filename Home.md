@@ -3,11 +3,14 @@ Welcome to the walz.alexanderboenninger wiki!
 ## Samstag
 * Fahrrad 
 * W-Lan
+  * Home
+  * Atelier
 * Geld
 * Arbeitsplatz
   * Schlüssel
   * [Ansprechpartner – Annegreth & Beat](https://github.com/signalwerk/B585/blob/master/people/seating.md)
 * Arbeiten
+* [Atelier](https://signalwerk.github.io/B585.website/)
 
 ## 1. Arbeitstag 
 ### Installation
