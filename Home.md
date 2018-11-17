@@ -12,7 +12,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Arbeiten
 * [Atelier](https://signalwerk.github.io/B585.website/)
 * 23.11.2018 – vormittag Vortrag
-* 26.11.2018 – Werkstatt besuch
+* 26.11.2018 – Werkstattbesuch
 
 ## 1. Arbeitstag 
 ### Installation
