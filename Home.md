@@ -6,7 +6,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Geld
 * Arbeitsplatz
   * Schlüssel
-  * [Ansprechpartner](https://github.com/signalwerk/B585)
+  * [Ansprechpartner – Annegreth & Beat](https://github.com/signalwerk/B585/blob/master/people/seating.md)
 * Arbeiten
 
 ## 1. Arbeitstag 
