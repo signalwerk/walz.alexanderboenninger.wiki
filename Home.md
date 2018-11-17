@@ -6,7 +6,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Arbeitsplatz
   * Schlüssel
   * Ansprechpartner
-
+* Arbeiten
 
 ## 1. Arbeitstag 
 ### Installation
