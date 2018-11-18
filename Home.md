@@ -18,7 +18,7 @@ Welcome to the walz.alexanderboenninger wiki!
 * Dropbox oder Google-Drive
  
 ### ToDo
-
+* https://signalwerk.github.io/walz.alexanderboenninger/posts/alex-in-zurich/
 * Instax
 * Mögliche Arbeiten
 * Zeit & Geld
