@@ -14,8 +14,8 @@ Welcome to the walz.alexanderboenninger wiki!
 ### Installation
 * SourceTree
 * node (yarn & npm)
-* Editor
-* Dropbox oder Google-Drive
+* ~~Editor~~
+* ~~Dropbox~~
  
 ### ToDo
 * https://signalwerk.github.io/walz.alexanderboenninger/posts/alex-in-zurich/
